@@ -38,3 +38,13 @@ Rio Tedy Adhyaksa Situmorang
 
 NIM: 4222411002
 Kelas: Robotika Malam A
+
+## Alur Continuous Integration
+
+GitHub Actions menjalankan pengujian otomatis ketika terjadi push ke branch main atau ketika Pull Request ditujukan ke branch main.
+
+Tahapan CI:
+1. Checkout repository.
+2. Menyiapkan Python 3.11.
+3. Menjalankan unit test menggunakan unittest.
+4. Memastikan seluruh pengujian berhasil.
