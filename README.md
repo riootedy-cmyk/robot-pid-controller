@@ -1,40 +1,40 @@
-
 # Robot PID Controller
 
-Proyek praktikum Version Control System (VCS) dan CI/CD bidang robotika.
+## Identitas Praktikan
+- Nama: Rio Tedy Adhyaksa Situmorang
+- NIM: 4222411002
+- Kelas: Robotika Malam A
+- GitHub: riootedy-cmyk
 
-## Tujuan
-- Implementasi algoritma PID Controller.
-- Pengelolaan kode menggunakan Git dan GitHub.
-- Penerapan Conventional Commits.
-- Pengembangan fitur menggunakan Branch dan Pull Request.
-- Pengujian otomatis menggunakan GitHub Actions.
-- Implementasi Anti-Windup untuk membatasi integral.
+## Deskripsi
+Implementasi algoritma PID Controller menggunakan Python untuk praktikum VCS dan CI/CD bidang robotika.
+
+## Fitur
+- Proportional (P), Integral (I), Derivative (D)
+- Anti-Windup
+- Reset Integral
+- Validasi dt
+- Unit Testing
+- GitHub Actions CI
+
+## Teknologi
+Python 3, Git, GitHub, GitHub Actions, unittest.
 
 ## Menjalankan Program
-
 ```bash
 python3 src/pid_controller.py
 ```
 
 ## Menjalankan Unit Test
-
 ```bash
 python3 -m unittest discover -s tests -v
 ```
 
-## Parameter PID
+## Hasil Pengujian
+Enam unit test berhasil dijalankan dengan status PASS.
 
-- Kp: 2.0
-- Ki: 0.5
-- Kd: 0.1
-- Setpoint: 100
-- Actual: 80
-- dt: 0.1
-- Integral Limit: 10.0
+## Author
+Rio Tedy Adhyaksa Situmorang
 
-## Identitas Praktikan
-
-- Nama: Afiandika Abdullah
-- NIM: 4222311007
-- Email: afiandikaabdullah646@gmail.com
+NIM: 4222411002
+Kelas: Robotika Malam A
